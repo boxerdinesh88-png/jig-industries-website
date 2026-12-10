@@ -33,6 +33,14 @@
     </div>
   </section>
 
+  <section class="photo-strip">
+    <div class="wrap">
+      <figure class="photo">
+        <img src="images/smiling-girls.jpg" alt="Smiling girls in a community school">
+      </figure>
+    </div>
+  </section>
+
   <section class="alt">
     <div class="wrap">
       <h2>Where Your Money Goes</h2>
@@ -54,5 +62,17 @@
     <p>&copy; 2026 JIG Industries. All rights reserved.</p>
   </div>
 </footer>
+<script>
+document.documentElement.classList.add('js');
+(function () {
+  var els = document.querySelectorAll('main section .card, main section h2, main section .split, main section .photo, main section .cols > div, .stats-row > div, .band-inner > div, .subscribe > div');
+  els.forEach(function (el, i) { el.classList.add('reveal'); el.style.transitionDelay = ((i % 4) * 90) + 'ms'; });
+  if (!('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
 </body>
 </html>

@@ -40,6 +40,20 @@
     </div>
   </section>
 
+  <section class="feature">
+    <div class="wrap cols">
+      <div>
+        <p class="eyebrow">Our approach</p>
+        <h2>A safe path to school for every child</h2>
+        <p>Many children in rural areas walk long distances to reach school. We support families with learning kits, mentoring and the small things that keep children in class.</p>
+        <p><a href="programs.html" class="btn">See Our Work</a></p>
+      </div>
+      <figure class="photo">
+        <img src="images/rural-kids.jpg" alt="Rural children walking to school">
+      </figure>
+    </div>
+  </section>
+
   <section class="stats">
     <div class="wrap stats-row">
       <div><strong>[0,000]+</strong><span>Children in our education programs</span></div>
@@ -107,5 +121,17 @@
     <p>&copy; 2026 JIG Industries. All rights reserved.</p>
   </div>
 </footer>
+<script>
+document.documentElement.classList.add('js');
+(function () {
+  var els = document.querySelectorAll('main section .card, main section h2, main section .split, main section .photo, main section .cols > div, .stats-row > div, .band-inner > div, .subscribe > div');
+  els.forEach(function (el, i) { el.classList.add('reveal'); el.style.transitionDelay = ((i % 4) * 90) + 'ms'; });
+  if (!('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
 </body>
 </html>

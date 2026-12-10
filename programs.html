@@ -30,7 +30,7 @@
       <div class="grid">
         <div class="card"><img class="thumb" src="images/program-education.jpg" alt="Children in a school mentoring session"><h3>Education</h3><p>After-school classes, school kits, scholarships and mentoring for children who are at risk of dropping out.</p></div>
         <div class="card"><img class="thumb" src="images/program-health.jpg" alt="Free health camp in a village"><h3>Health</h3><p>Free health camps, maternal and child health awareness, and referral support for serious treatment.</p></div>
-        <div class="card"><img class="icon" src="images/icon-water.svg" alt=""><h3>Clean Water</h3><p>Water filters and hand-pump repairs, along with hygiene and sanitation training for households.</p></div>
+        <div class="card"><img class="thumb" src="images/clean-water.jpg" alt="Hand pump at a school in India"><h3>Clean Water</h3><p>Water filters and hand-pump repairs, along with hygiene and sanitation training for households.</p></div>
         <div class="card"><img class="thumb" src="images/program-livelihood.jpg" alt="Women in a self-help group"><h3>Livelihood</h3><p>Vocational training, women's self-help groups and small-business start-up support.</p></div>
       </div>
     </div>
@@ -67,5 +67,17 @@
     <p>&copy; 2026 JIG Industries. All rights reserved.</p>
   </div>
 </footer>
+<script>
+document.documentElement.classList.add('js');
+(function () {
+  var els = document.querySelectorAll('main section .card, main section h2, main section .split, main section .photo, main section .cols > div, .stats-row > div, .band-inner > div, .subscribe > div');
+  els.forEach(function (el, i) { el.classList.add('reveal'); el.style.transitionDelay = ((i % 4) * 90) + 'ms'; });
+  if (!('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
 </body>
 </html>
