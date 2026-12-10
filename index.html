@@ -24,14 +24,44 @@
 </header>
 
 <main>
-  <div class="hero">
-    <div class="wrap">
-      <h1>Working together for a better community</h1>
-      <p>JIG Industries supports families with education, healthcare, clean water and livelihood programs, so every person gets a fair chance to grow.</p>
-      <a href="get-involved.html" class="btn">Donate Now</a>
-      <a href="get-involved.html" class="btn outline">Volunteer With Us</a>
+  <section class="hero-slider" aria-roledescription="carousel" aria-label="Highlights">
+    <div class="slides">
+      <div class="slide is-active" aria-hidden="false">
+        <img src="images/hero-kids.jpg" alt="Smiling school children in uniform">
+        <div class="slide-content wrap">
+          <h1>Working together for a better community</h1>
+          <p>JIG Industries supports families with education, healthcare, clean water and livelihood programs, so every person gets a fair chance to grow.</p>
+          <a href="get-involved.html" class="btn">Donate Now</a>
+          <a href="get-involved.html" class="btn outline">Volunteer With Us</a>
+        </div>
+      </div>
+      <div class="slide" aria-hidden="true">
+        <img src="images/program-health.jpg" alt="Free health camp in a village">
+        <div class="slide-content wrap">
+          <h2>Healthcare that reaches every village</h2>
+          <p>Free health camps, check-ups and referral support for families who cannot afford regular care.</p>
+          <a href="programs.html" class="btn">Our Health Programs</a>
+          <a href="get-involved.html" class="btn outline">Support This Work</a>
+        </div>
+      </div>
+      <div class="slide" aria-hidden="true">
+        <img src="images/clean-water.jpg" alt="Hand pump providing drinking water at a school">
+        <div class="slide-content wrap">
+          <h2>Clean water for healthier families</h2>
+          <p>Safe drinking water and hygiene awareness for villages and schools that need it most.</p>
+          <a href="programs.html" class="btn">See Clean Water Work</a>
+          <a href="contact.html" class="btn outline">Ask Us How</a>
+        </div>
+      </div>
     </div>
-  </div>
+    <button class="slider-btn prev" type="button" aria-label="Previous slide">&#8249;</button>
+    <button class="slider-btn next" type="button" aria-label="Next slide">&#8250;</button>
+    <div class="dots">
+      <button class="dot is-active" type="button" aria-label="Slide 1" aria-current="true"></button>
+      <button class="dot" type="button" aria-label="Slide 2"></button>
+      <button class="dot" type="button" aria-label="Slide 3"></button>
+    </div>
+  </section>
 
   <section class="intro">
     <div class="wrap">
@@ -55,7 +85,7 @@
     </div>
   </section>
 
-  <section class="stats">
+  <section class="stats stats-photo">
     <div class="wrap stats-row">
       <div><strong>2,500+</strong><span>Children in our education programs</span></div>
       <div><strong>1,800+</strong><span>Health consultations and camps</span></div>
@@ -77,6 +107,7 @@
   <section class="alt">
     <div class="wrap">
       <h2>What We Do</h2>
+      <figure class="photo photo-inline"><img src="images/program-livelihood.jpg" alt="Women in a self-help group"></figure>
       <div class="grid">
         <div class="card"><img class="icon" src="images/icon-education.svg" alt=""><h3>Education</h3><p>Learning support, school kits and mentoring for children from low-income families.</p></div>
         <div class="card"><img class="icon" src="images/icon-health.svg" alt=""><h3>Health</h3><p>Health camps, awareness drives and support for families who cannot afford care.</p></div>
@@ -87,7 +118,7 @@
     </div>
   </section>
 
-  <section class="band">
+  <section class="band band-photo">
     <div class="wrap band-inner">
       <div>
         <h2>Be part of the change</h2>
@@ -98,6 +129,7 @@
   </section>
 
   <section>
+    <figure class="photo photo-inline"><img src="images/smiling-girls.jpg" alt="Smiling girls in a community school"></figure>
     <div class="wrap subscribe">
       <div>
         <h2>Stay updated</h2>
