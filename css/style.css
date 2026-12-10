@@ -254,3 +254,7 @@ footer > .wrap > p:last-child { margin-top: 28px; padding-top: 20px; border-top:
 /* ---------- Page banner framing ---------- */
 .page-hero { min-height: 320px; background-position: center 30%; }
 .page-hero .wrap { width: 100%; }
+
+/* ---------- Hero slider framing ---------- */
+.slide img { object-position: center 30%; }
+@media (max-width: 700px) { .slide img { object-position: 60% 30%; } }
