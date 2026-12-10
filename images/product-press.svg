@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Press tool">
+  <rect width="600" height="400" fill="#eeeeee"/>
+  <ellipse cx="300" cy="332" rx="230" ry="12" fill="#00000026"/>
+  <rect x="120" y="260" width="360" height="60" rx="4" fill="#444444"/>
+  <rect x="240" y="260" width="120" height="60" fill="#eeeeee"/>
+  <rect x="110" y="240" width="380" height="8" fill="#1d1d1d"/>
+  <path d="M230 90 L370 90 L350 200 L250 200 Z" fill="#1d1d1d"/>
+  <rect x="200" y="200" width="200" height="16" fill="#C1272D"/>
+</svg>

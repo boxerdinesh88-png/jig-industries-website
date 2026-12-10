@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Manufacturing icon">
+  <g fill="none" stroke="#C1272D" stroke-width="6" stroke-linecap="round">
+    <circle cx="60" cy="60" r="30"/>
+    <circle cx="60" cy="60" r="12"/>
+    <circle cx="60" cy="60" r="44" stroke-width="12" stroke-dasharray="10 9"/>
+  </g>
+</svg>

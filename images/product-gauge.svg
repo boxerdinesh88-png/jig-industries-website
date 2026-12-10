@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Go and no-go gauges">
+  <rect width="600" height="400" fill="#eeeeee"/>
+  <ellipse cx="300" cy="318" rx="230" ry="12" fill="#00000026"/>
+  <circle cx="200" cy="200" r="80" fill="none" stroke="#1d1d1d" stroke-width="16"/>
+  <circle cx="420" cy="200" r="70" fill="none" stroke="#C1272D" stroke-width="16"/>
+  <rect x="280" y="190" width="70" height="20" fill="#444444"/>
+  <text x="200" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#1d1d1d">GO</text>
+  <text x="420" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#C1272D">NO GO</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Drilling jig">
+  <rect width="600" height="400" fill="#eeeeee"/>
+  <ellipse cx="300" cy="308" rx="200" ry="14" fill="#00000026"/>
+  <rect x="130" y="120" width="340" height="170" rx="10" fill="#ffffff" stroke="#1d1d1d" stroke-width="6"/>
+  <g fill="none" stroke="#C1272D" stroke-width="6">
+    <circle cx="200" cy="170" r="22"/><circle cx="300" cy="170" r="22"/><circle cx="400" cy="170" r="22"/>
+    <circle cx="200" cy="240" r="22"/><circle cx="300" cy="240" r="22"/><circle cx="400" cy="240" r="22"/>
+  </g>
+  <g fill="#1d1d1d">
+    <circle cx="200" cy="170" r="8"/><circle cx="300" cy="170" r="8"/><circle cx="400" cy="170" r="8"/>
+    <circle cx="200" cy="240" r="8"/><circle cx="300" cy="240" r="8"/><circle cx="400" cy="240" r="8"/>
+  </g>
+</svg>
