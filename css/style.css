@@ -250,3 +250,7 @@ footer > .wrap > p:last-child { margin-top: 28px; padding-top: 20px; border-top:
 .page-hero.hero-involved { background: linear-gradient(90deg, rgba(20, 22, 26, .88) 0%, rgba(20, 22, 26, .55) 60%, rgba(20, 22, 26, .35) 100%), url("../images/smiling-girls.jpg") center / cover no-repeat, var(--ink); }
 .page-hero.hero-contact { background: linear-gradient(90deg, rgba(20, 22, 26, .88) 0%, rgba(20, 22, 26, .55) 60%, rgba(20, 22, 26, .35) 100%), url("../images/rural-kids.jpg") center / cover no-repeat, var(--ink); }
 .page-hero { min-height: 260px; display: flex; align-items: center; }
+
+/* ---------- Page banner framing ---------- */
+.page-hero { min-height: 320px; background-position: center 30%; }
+.page-hero .wrap { width: 100%; }
