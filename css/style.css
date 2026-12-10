@@ -33,7 +33,7 @@ li { margin-bottom: 8px; }
 /* ---------- Header ---------- */
 header { background: var(--white); position: sticky; top: 0; z-index: 20; box-shadow: 0 1px 0 var(--line); }
 header::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 3px; background: var(--red); }
-.topbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding: 14px 0; }
+.topbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding: 14px 24px; }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); font-weight: 800; font-size: 1.15rem; letter-spacing: .02em; text-decoration: none; }
 .brand img { height: 52px; width: auto; }
 .brand:hover { color: var(--ink); }
@@ -180,11 +180,11 @@ footer > .wrap > p:last-child { margin-top: 28px; padding-top: 20px; border-top:
 .nav-toggle { display: none; background: none; border: 2px solid var(--ink); border-radius: 6px; padding: 6px 12px; font: 600 .95rem var(--font); color: var(--ink); cursor: pointer; }
 .nav-toggle:hover { border-color: var(--red); color: var(--red); }
 @media (max-width: 900px) {
-  .topbar { flex-wrap: wrap; justify-content: space-between; text-align: left; padding: 12px 0; }
+  .topbar { flex-wrap: wrap; justify-content: space-between; text-align: left; padding: 12px 24px; }
   .nav-toggle { display: block; }
   nav { display: none; width: 100%; flex-direction: column; gap: 0; padding: 4px 0 10px; border-top: 1px solid var(--line); }
   nav.open { display: flex; }
-  nav a { width: 100%; padding: 12px 4px; border-radius: 0; border-bottom: 1px solid var(--line); }
+  nav a { width: 100%; padding: 14px 4px; border-radius: 0; border-bottom: 1px solid var(--line); }
   nav a:last-child { border-bottom: 0; }
   nav a.active::after { left: 4px; right: auto; width: 40px; bottom: 6px; }
 }
