@@ -12,7 +12,8 @@
 <header>
   <div class="wrap topbar">
     <a href="index.html" class="brand"><img src="images/logo.svg" alt="JIG Industries logo">JIG Industries</a>
-    <nav>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav">
       <a href="index.html" class="active">Home</a>
       <a href="about.html">About</a>
       <a href="programs.html">Programs</a>
@@ -123,6 +124,13 @@
 </footer>
 <script>
 document.documentElement.classList.add('js');
+(function () {
+  var btn = document.querySelector('.nav-toggle'), nav = document.querySelector('header nav');
+  if (btn && nav) btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+})();
 (function () {
   var els = document.querySelectorAll('main section .card, main section h2, main section .split, main section .photo, main section .cols > div, .stats-row > div, .band-inner > div, .subscribe > div');
   els.forEach(function (el, i) { el.classList.add('reveal'); el.style.transitionDelay = ((i % 4) * 90) + 'ms'; });
