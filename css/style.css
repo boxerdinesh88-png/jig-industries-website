@@ -243,3 +243,10 @@ footer > .wrap > p:last-child { margin-top: 28px; padding-top: 20px; border-top:
 .band-photo { background: linear-gradient(120deg, rgba(185, 28, 35, .94), rgba(143, 20, 25, .94)), url("../images/rural-kids.jpg") center / cover no-repeat; }
 .stats-photo { background: linear-gradient(rgba(31, 35, 40, .9), rgba(31, 35, 40, .9)), url("../images/page-children.jpg") center / cover no-repeat; }
 @media (max-width: 700px) { .photo-inline img { height: 200px; } }
+
+/* ---------- Page banner images ---------- */
+.page-hero.hero-about { background: linear-gradient(90deg, rgba(20, 22, 26, .88) 0%, rgba(20, 22, 26, .55) 60%, rgba(20, 22, 26, .35) 100%), url("../images/program-education.jpg") center / cover no-repeat, var(--ink); }
+.page-hero.hero-programs { background: linear-gradient(90deg, rgba(20, 22, 26, .88) 0%, rgba(20, 22, 26, .55) 60%, rgba(20, 22, 26, .35) 100%), url("../images/program-livelihood.jpg") center / cover no-repeat, var(--ink); }
+.page-hero.hero-involved { background: linear-gradient(90deg, rgba(20, 22, 26, .88) 0%, rgba(20, 22, 26, .55) 60%, rgba(20, 22, 26, .35) 100%), url("../images/smiling-girls.jpg") center / cover no-repeat, var(--ink); }
+.page-hero.hero-contact { background: linear-gradient(90deg, rgba(20, 22, 26, .88) 0%, rgba(20, 22, 26, .55) 60%, rgba(20, 22, 26, .35) 100%), url("../images/rural-kids.jpg") center / cover no-repeat, var(--ink); }
+.page-hero { min-height: 260px; display: flex; align-items: center; }
