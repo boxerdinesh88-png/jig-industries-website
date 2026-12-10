@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Health icon">
+  <g fill="none" stroke="#C1272D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 98 C30 76 18 62 18 44 C18 30 30 20 44 20 C52 20 58 25 60 30 C62 25 68 20 76 20 C90 20 102 30 102 44 C102 62 90 76 60 98 Z"/>
+    <path d="M44 56 H52 L56 46 L64 66 L68 56 H76"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Livelihood icon">
+  <g fill="none" stroke="#C1272D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="42" cy="40" r="12"/>
+    <circle cx="78" cy="40" r="12"/>
+    <path d="M18 92 C18 72 30 64 42 64 C50 64 56 67 60 72 C64 67 70 64 78 64 C90 64 102 72 102 92"/>
+  </g>
+</svg>

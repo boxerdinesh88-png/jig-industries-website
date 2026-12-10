@@ -2,9 +2,10 @@
 
 | File | Source | License |
 |---|---|---|
-| `images/photo-machine-shop.jpg` | [Machine Shop Men GPN-2000-000364](https://commons.wikimedia.org/wiki/File:Machine_Shop_Men_GPN-2000-000364.jpg), Wikimedia Commons | Public domain |
-| `images/photo-lathe.jpg` | [Metal lathe used to produce flywheels](https://commons.wikimedia.org/wiki/File:Metal_lathe_used_to_produce_flywheels.JPG), Wikimedia Commons | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `images/community-volunteers.jpg` | [Volunteers from the community lend a helping hand](https://commons.wikimedia.org/wiki/File:Volunteers_from_the_community_lend_a_helping_hand._(5913279092).jpg), Wikimedia Commons | Public domain |
+| `images/village-school.jpg` | [A children village school in Solan, Himachal Pradesh](https://commons.wikimedia.org/wiki/File:Rural_Village_Children_School_in_Solan_Himachal_Pradesh_India.jpg), Wikimedia Commons | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `images/helping-community.jpg` | [Helping the Community](https://commons.wikimedia.org/wiki/File:Helping_the_Community_(21325354723).jpg), Wikimedia Commons | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 
-The lathe photo is licensed CC BY-SA 4.0. If you reuse it, credit the author shown on its Commons page and keep the same license.
+CC BY and CC BY-SA photos need credit to their authors, shown on their Commons pages. Keep the same license if you reuse them.
 
-All SVG illustrations in `images/` (logo, hero banner, product and service icons) were drawn for this site.
+All icons and the logo in `images/` were drawn for this site.

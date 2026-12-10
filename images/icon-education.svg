@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Education icon">
+  <g fill="none" stroke="#C1272D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 36 L100 52 L60 68 L20 52 Z"/>
+    <path d="M36 62 V84 Q60 96 84 84 V62"/>
+    <line x1="100" y1="52" x2="100" y2="80"/>
+  </g>
+</svg>
