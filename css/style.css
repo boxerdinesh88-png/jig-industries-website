@@ -53,3 +53,30 @@ footer a { color: #fff; }
   nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; }
   nav a { margin: 0; font-size: .95rem; }
 }
+
+/* Home page sections */
+.hero { min-height: 560px; display: flex; align-items: center; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; color: var(--red); font-weight: 700; font-size: .85rem; margin: 0 0 8px; }
+.intro { text-align: center; padding-bottom: 32px; }
+.intro p { max-width: 680px; margin: 0 auto; }
+.stats { background: var(--dark); color: #fff; padding: 48px 0; }
+.stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; text-align: center; }
+.stats-row strong { display: block; font-size: 2.4rem; color: #fff; }
+.stats-row span { color: #ccc; font-size: .95rem; }
+.stats .note { text-align: center; color: #999; font-size: .85rem; margin: 20px 0 0; }
+.note { font-size: .9rem; color: #666; margin-top: 16px; }
+.split { display: flex; height: 56px; border-radius: 4px; overflow: hidden; margin-top: 16px; font-weight: 700; }
+.split-program { background: var(--red); color: #fff; display: flex; align-items: center; justify-content: center; }
+.split-admin { background: #ddd; color: var(--dark); display: flex; align-items: center; justify-content: center; }
+.band { background: var(--red); color: #fff; padding: 56px 0; }
+.band h2, .band p { color: #fff; }
+.band-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+.band p { margin: 0; max-width: 560px; }
+.band .btn { background: #fff; color: var(--red); }
+.subscribe { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
+.subscribe p { margin: 0; }
+.subscribe form { display: flex; gap: 10px; flex: 1; min-width: 280px; max-width: 480px; }
+.subscribe input { margin: 0; flex: 1; }
+.subscribe .btn { border: 0; cursor: pointer; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 700px) { .hero { min-height: 480px; } .subscribe form { flex-direction: column; } }
